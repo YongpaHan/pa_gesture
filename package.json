@@ -1,0 +1,46 @@
+{
+  "name": "pa_gesture",
+  "version": "1.4.0",
+  "license": "MIT",
+  "private": false,
+  "description": "Composable gesture controller for drag, pan, rotate, zoom, and CSS variable output.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "preview": "vite preview",
+    "pack:check": "npm pack --dry-run"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist/index.js",
+    "dist/index.cjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "gesture",
+    "pointer",
+    "drag",
+    "zoom",
+    "rotate",
+    "pan"
+  ],
+  "devDependencies": {
+    "reset-css": "^5.0.2",
+    "vite": "^8.0.0-beta.13"
+  },
+  "overrides": {
+    "vite": "^8.0.0-beta.13"
+  }
+}
